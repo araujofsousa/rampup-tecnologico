@@ -1,0 +1,1122 @@
+[
+    {
+        "id": 1,
+        "nome": "Alimentos Bauducco 160",
+        "categoria": "Alimentos",
+        "preco": 1298.26,
+        "marca": "Bauducco",
+        "descricao": "Alimentos da marca Bauducco, modelo 2022, ideal para uso diário.",
+        "estoque": 92,
+        "avaliacao": 3.7,
+        "tags": [
+            "alimentos",
+            "bauducco",
+            "promoção",
+            "qualidade"
+        ]
+    },
+    {
+        "id": 2,
+        "nome": "Eletrônicos Sony 145",
+        "categoria": "Eletrônicos",
+        "preco": 320.26,
+        "marca": "Sony",
+        "descricao": "Eletrônicos da marca Sony, modelo 2024, ideal para uso diário.",
+        "estoque": 54,
+        "avaliacao": 3.7,
+        "tags": [
+            "eletrônicos",
+            "sony",
+            "promoção",
+            "qualidade"
+        ]
+    },
+    {
+        "id": 3,
+        "nome": "Beleza L'Oréal 899",
+        "categoria": "Beleza",
+        "preco": 1256.82,
+        "marca": "L'Oréal",
+        "descricao": "Beleza da marca L'Oréal, modelo 2024, ideal para uso diário.",
+        "estoque": 65,
+        "avaliacao": 4.2,
+        "tags": [
+            "beleza",
+            "l'oréal",
+            "promoção",
+            "qualidade"
+        ]
+    },
+    {
+        "id": 4,
+        "nome": "Informática Acer 359",
+        "categoria": "Informática",
+        "preco": 4954.29,
+        "marca": "Acer",
+        "descricao": "Informática da marca Acer, modelo 2020, ideal para uso diário.",
+        "estoque": 86,
+        "avaliacao": 4.3,
+        "tags": [
+            "informática",
+            "acer",
+            "promoção",
+            "qualidade"
+        ]
+    },
+    {
+        "id": 5,
+        "nome": "Livros Companhia das Letras 616",
+        "categoria": "Livros",
+        "preco": 4407.1,
+        "marca": "Companhia das Letras",
+        "descricao": "Livros da marca Companhia das Letras, modelo 2020, ideal para uso diário.",
+        "estoque": 5,
+        "avaliacao": 4.8,
+        "tags": [
+            "livros",
+            "companhia das letras",
+            "promoção",
+            "qualidade"
+        ]
+    },
+    {
+        "id": 6,
+        "nome": "Livros HarperCollins 627",
+        "categoria": "Livros",
+        "preco": 3362.53,
+        "marca": "HarperCollins",
+        "descricao": "Livros da marca HarperCollins, modelo 2023, ideal para uso diário.",
+        "estoque": 22,
+        "avaliacao": 4.7,
+        "tags": [
+            "livros",
+            "harpercollins",
+            "promoção",
+            "qualidade"
+        ]
+    },
+    {
+        "id": 7,
+        "nome": "Informática Acer 398",
+        "categoria": "Informática",
+        "preco": 632.62,
+        "marca": "Acer",
+        "descricao": "Informática da marca Acer, modelo 2023, ideal para uso diário.",
+        "estoque": 61,
+        "avaliacao": 3.5,
+        "tags": [
+            "informática",
+            "acer",
+            "promoção",
+            "qualidade"
+        ]
+    },
+    {
+        "id": 8,
+        "nome": "Esportes Puma 719",
+        "categoria": "Esportes",
+        "preco": 2043.82,
+        "marca": "Puma",
+        "descricao": "Esportes da marca Puma, modelo 2025, ideal para uso diário.",
+        "estoque": 8,
+        "avaliacao": 3.6,
+        "tags": [
+            "esportes",
+            "puma",
+            "promoção",
+            "qualidade"
+        ]
+    },
+    {
+        "id": 9,
+        "nome": "Casa Philco 832",
+        "categoria": "Casa",
+        "preco": 1613.38,
+        "marca": "Philco",
+        "descricao": "Casa da marca Philco, modelo 2025, ideal para uso diário.",
+        "estoque": 23,
+        "avaliacao": 3.9,
+        "tags": [
+            "casa",
+            "philco",
+            "promoção",
+            "qualidade"
+        ]
+    },
+    {
+        "id": 10,
+        "nome": "Eletrônicos Sony 633",
+        "categoria": "Eletrônicos",
+        "preco": 4835.56,
+        "marca": "Sony",
+        "descricao": "Eletrônicos da marca Sony, modelo 2024, ideal para uso diário.",
+        "estoque": 17,
+        "avaliacao": 3.6,
+        "tags": [
+            "eletrônicos",
+            "sony",
+            "promoção",
+            "qualidade"
+        ]
+    },
+    {
+        "id": 11,
+        "nome": "Alimentos Yoki 444",
+        "categoria": "Alimentos",
+        "preco": 4401.22,
+        "marca": "Yoki",
+        "descricao": "Alimentos da marca Yoki, modelo 2024, ideal para uso diário.",
+        "estoque": 22,
+        "avaliacao": 4.3,
+        "tags": [
+            "alimentos",
+            "yoki",
+            "promoção",
+            "qualidade"
+        ]
+    },
+    {
+        "id": 12,
+        "nome": "Esportes Nike 755",
+        "categoria": "Esportes",
+        "preco": 3917.43,
+        "marca": "Nike",
+        "descricao": "Esportes da marca Nike, modelo 2020, ideal para uso diário.",
+        "estoque": 74,
+        "avaliacao": 4.2,
+        "tags": [
+            "esportes",
+            "nike",
+            "promoção",
+            "qualidade"
+        ]
+    },
+    {
+        "id": 13,
+        "nome": "Livros Rocco 828",
+        "categoria": "Livros",
+        "preco": 525.83,
+        "marca": "Rocco",
+        "descricao": "Livros da marca Rocco, modelo 2020, ideal para uso diário.",
+        "estoque": 74,
+        "avaliacao": 3.8,
+        "tags": [
+            "livros",
+            "rocco",
+            "promoção",
+            "qualidade"
+        ]
+    },
+    {
+        "id": 14,
+        "nome": "Informática Acer 276",
+        "categoria": "Informática",
+        "preco": 4889.46,
+        "marca": "Acer",
+        "descricao": "Informática da marca Acer, modelo 2022, ideal para uso diário.",
+        "estoque": 94,
+        "avaliacao": 4.1,
+        "tags": [
+            "informática",
+            "acer",
+            "promoção",
+            "qualidade"
+        ]
+    },
+    {
+        "id": 15,
+        "nome": "Eletrônicos Samsung 246",
+        "categoria": "Eletrônicos",
+        "preco": 457.23,
+        "marca": "Samsung",
+        "descricao": "Eletrônicos da marca Samsung, modelo 2024, ideal para uso diário.",
+        "estoque": 94,
+        "avaliacao": 4.0,
+        "tags": [
+            "eletrônicos",
+            "samsung",
+            "promoção",
+            "qualidade"
+        ]
+    },
+    {
+        "id": 16,
+        "nome": "Livros HarperCollins 204",
+        "categoria": "Livros",
+        "preco": 502.54,
+        "marca": "HarperCollins",
+        "descricao": "Livros da marca HarperCollins, modelo 2021, ideal para uso diário.",
+        "estoque": 100,
+        "avaliacao": 4.4,
+        "tags": [
+            "livros",
+            "harpercollins",
+            "promoção",
+            "qualidade"
+        ]
+    },
+    {
+        "id": 17,
+        "nome": "Alimentos Yoki 255",
+        "categoria": "Alimentos",
+        "preco": 579.34,
+        "marca": "Yoki",
+        "descricao": "Alimentos da marca Yoki, modelo 2022, ideal para uso diário.",
+        "estoque": 27,
+        "avaliacao": 4.8,
+        "tags": [
+            "alimentos",
+            "yoki",
+            "promoção",
+            "qualidade"
+        ]
+    },
+    {
+        "id": 18,
+        "nome": "Informática Dell 269",
+        "categoria": "Informática",
+        "preco": 4270.69,
+        "marca": "Dell",
+        "descricao": "Informática da marca Dell, modelo 2021, ideal para uso diário.",
+        "estoque": 42,
+        "avaliacao": 4.4,
+        "tags": [
+            "informática",
+            "dell",
+            "promoção",
+            "qualidade"
+        ]
+    },
+    {
+        "id": 19,
+        "nome": "Alimentos Sadía 853",
+        "categoria": "Alimentos",
+        "preco": 4226.02,
+        "marca": "Sadía",
+        "descricao": "Alimentos da marca Sadía, modelo 2024, ideal para uso diário.",
+        "estoque": 93,
+        "avaliacao": 5.0,
+        "tags": [
+            "alimentos",
+            "sadía",
+            "promoção",
+            "qualidade"
+        ]
+    },
+    {
+        "id": 20,
+        "nome": "Eletrônicos Apple 388",
+        "categoria": "Eletrônicos",
+        "preco": 3802.09,
+        "marca": "Apple",
+        "descricao": "Eletrônicos da marca Apple, modelo 2024, ideal para uso diário.",
+        "estoque": 25,
+        "avaliacao": 4.8,
+        "tags": [
+            "eletrônicos",
+            "apple",
+            "promoção",
+            "qualidade"
+        ]
+    },
+    {
+        "id": 21,
+        "nome": "Beleza Nivea 938",
+        "categoria": "Beleza",
+        "preco": 1242.73,
+        "marca": "Nivea",
+        "descricao": "Beleza da marca Nivea, modelo 2022, ideal para uso diário.",
+        "estoque": 67,
+        "avaliacao": 4.6,
+        "tags": [
+            "beleza",
+            "nivea",
+            "promoção",
+            "qualidade"
+        ]
+    },
+    {
+        "id": 22,
+        "nome": "Alimentos Yoki 162",
+        "categoria": "Alimentos",
+        "preco": 4932.73,
+        "marca": "Yoki",
+        "descricao": "Alimentos da marca Yoki, modelo 2020, ideal para uso diário.",
+        "estoque": 24,
+        "avaliacao": 4.2,
+        "tags": [
+            "alimentos",
+            "yoki",
+            "promoção",
+            "qualidade"
+        ]
+    },
+    {
+        "id": 23,
+        "nome": "Eletrônicos Samsung 147",
+        "categoria": "Eletrônicos",
+        "preco": 1162.9,
+        "marca": "Samsung",
+        "descricao": "Eletrônicos da marca Samsung, modelo 2025, ideal para uso diário.",
+        "estoque": 10,
+        "avaliacao": 3.7,
+        "tags": [
+            "eletrônicos",
+            "samsung",
+            "promoção",
+            "qualidade"
+        ]
+    },
+    {
+        "id": 24,
+        "nome": "Livros Companhia das Letras 619",
+        "categoria": "Livros",
+        "preco": 2057.78,
+        "marca": "Companhia das Letras",
+        "descricao": "Livros da marca Companhia das Letras, modelo 2022, ideal para uso diário.",
+        "estoque": 46,
+        "avaliacao": 4.1,
+        "tags": [
+            "livros",
+            "companhia das letras",
+            "promoção",
+            "qualidade"
+        ]
+    },
+    {
+        "id": 25,
+        "nome": "Esportes Adidas 278",
+        "categoria": "Esportes",
+        "preco": 3644.1,
+        "marca": "Adidas",
+        "descricao": "Esportes da marca Adidas, modelo 2020, ideal para uso diário.",
+        "estoque": 59,
+        "avaliacao": 3.9,
+        "tags": [
+            "esportes",
+            "adidas",
+            "promoção",
+            "qualidade"
+        ]
+    },
+    {
+        "id": 26,
+        "nome": "Esportes Nike 925",
+        "categoria": "Esportes",
+        "preco": 93.76,
+        "marca": "Nike",
+        "descricao": "Esportes da marca Nike, modelo 2024, ideal para uso diário.",
+        "estoque": 72,
+        "avaliacao": 4.3,
+        "tags": [
+            "esportes",
+            "nike",
+            "promoção",
+            "qualidade"
+        ]
+    },
+    {
+        "id": 27,
+        "nome": "Casa Tramontina 618",
+        "categoria": "Casa",
+        "preco": 4679.27,
+        "marca": "Tramontina",
+        "descricao": "Casa da marca Tramontina, modelo 2022, ideal para uso diário.",
+        "estoque": 59,
+        "avaliacao": 3.9,
+        "tags": [
+            "casa",
+            "tramontina",
+            "promoção",
+            "qualidade"
+        ]
+    },
+    {
+        "id": 28,
+        "nome": "Eletrônicos Sony 328",
+        "categoria": "Eletrônicos",
+        "preco": 449.73,
+        "marca": "Sony",
+        "descricao": "Eletrônicos da marca Sony, modelo 2025, ideal para uso diário.",
+        "estoque": 81,
+        "avaliacao": 4.6,
+        "tags": [
+            "eletrônicos",
+            "sony",
+            "promoção",
+            "qualidade"
+        ]
+    },
+    {
+        "id": 29,
+        "nome": "Informática Lenovo 932",
+        "categoria": "Informática",
+        "preco": 2247.51,
+        "marca": "Lenovo",
+        "descricao": "Informática da marca Lenovo, modelo 2023, ideal para uso diário.",
+        "estoque": 93,
+        "avaliacao": 3.8,
+        "tags": [
+            "informática",
+            "lenovo",
+            "promoção",
+            "qualidade"
+        ]
+    },
+    {
+        "id": 30,
+        "nome": "Alimentos Bauducco 811",
+        "categoria": "Alimentos",
+        "preco": 2517.88,
+        "marca": "Bauducco",
+        "descricao": "Alimentos da marca Bauducco, modelo 2024, ideal para uso diário.",
+        "estoque": 12,
+        "avaliacao": 3.7,
+        "tags": [
+            "alimentos",
+            "bauducco",
+            "promoção",
+            "qualidade"
+        ]
+    },
+    {
+        "id": 31,
+        "nome": "Casa Philco 172",
+        "categoria": "Casa",
+        "preco": 4717.77,
+        "marca": "Philco",
+        "descricao": "Casa da marca Philco, modelo 2022, ideal para uso diário.",
+        "estoque": 96,
+        "avaliacao": 4.4,
+        "tags": [
+            "casa",
+            "philco",
+            "promoção",
+            "qualidade"
+        ]
+    },
+    {
+        "id": 32,
+        "nome": "Livros Companhia das Letras 375",
+        "categoria": "Livros",
+        "preco": 1752.16,
+        "marca": "Companhia das Letras",
+        "descricao": "Livros da marca Companhia das Letras, modelo 2021, ideal para uso diário.",
+        "estoque": 27,
+        "avaliacao": 4.9,
+        "tags": [
+            "livros",
+            "companhia das letras",
+            "promoção",
+            "qualidade"
+        ]
+    },
+    {
+        "id": 33,
+        "nome": "Alimentos Bauducco 309",
+        "categoria": "Alimentos",
+        "preco": 555.05,
+        "marca": "Bauducco",
+        "descricao": "Alimentos da marca Bauducco, modelo 2022, ideal para uso diário.",
+        "estoque": 27,
+        "avaliacao": 4.8,
+        "tags": [
+            "alimentos",
+            "bauducco",
+            "promoção",
+            "qualidade"
+        ]
+    },
+    {
+        "id": 34,
+        "nome": "Esportes Puma 894",
+        "categoria": "Esportes",
+        "preco": 4598.17,
+        "marca": "Puma",
+        "descricao": "Esportes da marca Puma, modelo 2022, ideal para uso diário.",
+        "estoque": 97,
+        "avaliacao": 4.4,
+        "tags": [
+            "esportes",
+            "puma",
+            "promoção",
+            "qualidade"
+        ]
+    },
+    {
+        "id": 35,
+        "nome": "Informática Asus 396",
+        "categoria": "Informática",
+        "preco": 211.55,
+        "marca": "Asus",
+        "descricao": "Informática da marca Asus, modelo 2021, ideal para uso diário.",
+        "estoque": 37,
+        "avaliacao": 4.2,
+        "tags": [
+            "informática",
+            "asus",
+            "promoção",
+            "qualidade"
+        ]
+    },
+    {
+        "id": 36,
+        "nome": "Esportes Nike 796",
+        "categoria": "Esportes",
+        "preco": 292.17,
+        "marca": "Nike",
+        "descricao": "Esportes da marca Nike, modelo 2025, ideal para uso diário.",
+        "estoque": 10,
+        "avaliacao": 4.8,
+        "tags": [
+            "esportes",
+            "nike",
+            "promoção",
+            "qualidade"
+        ]
+    },
+    {
+        "id": 37,
+        "nome": "Livros Companhia das Letras 176",
+        "categoria": "Livros",
+        "preco": 786.01,
+        "marca": "Companhia das Letras",
+        "descricao": "Livros da marca Companhia das Letras, modelo 2022, ideal para uso diário.",
+        "estoque": 36,
+        "avaliacao": 4.4,
+        "tags": [
+            "livros",
+            "companhia das letras",
+            "promoção",
+            "qualidade"
+        ]
+    },
+    {
+        "id": 38,
+        "nome": "Alimentos Perdigão 422",
+        "categoria": "Alimentos",
+        "preco": 723.0,
+        "marca": "Perdigão",
+        "descricao": "Alimentos da marca Perdigão, modelo 2020, ideal para uso diário.",
+        "estoque": 39,
+        "avaliacao": 4.8,
+        "tags": [
+            "alimentos",
+            "perdigão",
+            "promoção",
+            "qualidade"
+        ]
+    },
+    {
+        "id": 39,
+        "nome": "Beleza L'Oréal 735",
+        "categoria": "Beleza",
+        "preco": 728.09,
+        "marca": "L'Oréal",
+        "descricao": "Beleza da marca L'Oréal, modelo 2025, ideal para uso diário.",
+        "estoque": 43,
+        "avaliacao": 4.9,
+        "tags": [
+            "beleza",
+            "l'oréal",
+            "promoção",
+            "qualidade"
+        ]
+    },
+    {
+        "id": 40,
+        "nome": "Esportes Puma 978",
+        "categoria": "Esportes",
+        "preco": 4594.56,
+        "marca": "Puma",
+        "descricao": "Esportes da marca Puma, modelo 2025, ideal para uso diário.",
+        "estoque": 11,
+        "avaliacao": 4.4,
+        "tags": [
+            "esportes",
+            "puma",
+            "promoção",
+            "qualidade"
+        ]
+    },
+    {
+        "id": 41,
+        "nome": "Esportes Puma 325",
+        "categoria": "Esportes",
+        "preco": 3736.41,
+        "marca": "Puma",
+        "descricao": "Esportes da marca Puma, modelo 2023, ideal para uso diário.",
+        "estoque": 71,
+        "avaliacao": 5.0,
+        "tags": [
+            "esportes",
+            "puma",
+            "promoção",
+            "qualidade"
+        ]
+    },
+    {
+        "id": 42,
+        "nome": "Livros Intrínseca 878",
+        "categoria": "Livros",
+        "preco": 2978.56,
+        "marca": "Intrínseca",
+        "descricao": "Livros da marca Intrínseca, modelo 2023, ideal para uso diário.",
+        "estoque": 67,
+        "avaliacao": 4.3,
+        "tags": [
+            "livros",
+            "intrínseca",
+            "promoção",
+            "qualidade"
+        ]
+    },
+    {
+        "id": 43,
+        "nome": "Beleza O Boticário 647",
+        "categoria": "Beleza",
+        "preco": 2378.72,
+        "marca": "O Boticário",
+        "descricao": "Beleza da marca O Boticário, modelo 2023, ideal para uso diário.",
+        "estoque": 66,
+        "avaliacao": 4.9,
+        "tags": [
+            "beleza",
+            "o boticário",
+            "promoção",
+            "qualidade"
+        ]
+    },
+    {
+        "id": 44,
+        "nome": "Beleza L'Oréal 984",
+        "categoria": "Beleza",
+        "preco": 3774.7,
+        "marca": "L'Oréal",
+        "descricao": "Beleza da marca L'Oréal, modelo 2023, ideal para uso diário.",
+        "estoque": 27,
+        "avaliacao": 4.1,
+        "tags": [
+            "beleza",
+            "l'oréal",
+            "promoção",
+            "qualidade"
+        ]
+    },
+    {
+        "id": 45,
+        "nome": "Esportes Nike 878",
+        "categoria": "Esportes",
+        "preco": 3223.81,
+        "marca": "Nike",
+        "descricao": "Esportes da marca Nike, modelo 2022, ideal para uso diário.",
+        "estoque": 93,
+        "avaliacao": 4.7,
+        "tags": [
+            "esportes",
+            "nike",
+            "promoção",
+            "qualidade"
+        ]
+    },
+    {
+        "id": 46,
+        "nome": "Casa Britânia 862",
+        "categoria": "Casa",
+        "preco": 3177.06,
+        "marca": "Britânia",
+        "descricao": "Casa da marca Britânia, modelo 2020, ideal para uso diário.",
+        "estoque": 13,
+        "avaliacao": 4.3,
+        "tags": [
+            "casa",
+            "britânia",
+            "promoção",
+            "qualidade"
+        ]
+    },
+    {
+        "id": 47,
+        "nome": "Livros Intrínseca 877",
+        "categoria": "Livros",
+        "preco": 547.08,
+        "marca": "Intrínseca",
+        "descricao": "Livros da marca Intrínseca, modelo 2024, ideal para uso diário.",
+        "estoque": 85,
+        "avaliacao": 4.1,
+        "tags": [
+            "livros",
+            "intrínseca",
+            "promoção",
+            "qualidade"
+        ]
+    },
+    {
+        "id": 48,
+        "nome": "Esportes Adidas 260",
+        "categoria": "Esportes",
+        "preco": 687.32,
+        "marca": "Adidas",
+        "descricao": "Esportes da marca Adidas, modelo 2022, ideal para uso diário.",
+        "estoque": 49,
+        "avaliacao": 3.7,
+        "tags": [
+            "esportes",
+            "adidas",
+            "promoção",
+            "qualidade"
+        ]
+    },
+    {
+        "id": 49,
+        "nome": "Eletrônicos LG 951",
+        "categoria": "Eletrônicos",
+        "preco": 4194.06,
+        "marca": "LG",
+        "descricao": "Eletrônicos da marca LG, modelo 2020, ideal para uso diário.",
+        "estoque": 81,
+        "avaliacao": 4.9,
+        "tags": [
+            "eletrônicos",
+            "lg",
+            "promoção",
+            "qualidade"
+        ]
+    },
+    {
+        "id": 50,
+        "nome": "Esportes Adidas 372",
+        "categoria": "Esportes",
+        "preco": 4207.55,
+        "marca": "Adidas",
+        "descricao": "Esportes da marca Adidas, modelo 2020, ideal para uso diário.",
+        "estoque": 61,
+        "avaliacao": 4.5,
+        "tags": [
+            "esportes",
+            "adidas",
+            "promoção",
+            "qualidade"
+        ]
+    },
+    {
+        "id": 51,
+        "nome": "Eletrônicos Apple 409",
+        "categoria": "Eletrônicos",
+        "preco": 2586.43,
+        "marca": "Apple",
+        "descricao": "Eletrônicos da marca Apple, modelo 2020, ideal para uso diário.",
+        "estoque": 84,
+        "avaliacao": 4.7,
+        "tags": [
+            "eletrônicos",
+            "apple",
+            "promoção",
+            "qualidade"
+        ]
+    },
+    {
+        "id": 52,
+        "nome": "Informática Lenovo 821",
+        "categoria": "Informática",
+        "preco": 1018.58,
+        "marca": "Lenovo",
+        "descricao": "Informática da marca Lenovo, modelo 2025, ideal para uso diário.",
+        "estoque": 88,
+        "avaliacao": 3.6,
+        "tags": [
+            "informática",
+            "lenovo",
+            "promoção",
+            "qualidade"
+        ]
+    },
+    {
+        "id": 53,
+        "nome": "Beleza Maybelline 598",
+        "categoria": "Beleza",
+        "preco": 2596.43,
+        "marca": "Maybelline",
+        "descricao": "Beleza da marca Maybelline, modelo 2023, ideal para uso diário.",
+        "estoque": 41,
+        "avaliacao": 4.8,
+        "tags": [
+            "beleza",
+            "maybelline",
+            "promoção",
+            "qualidade"
+        ]
+    },
+    {
+        "id": 54,
+        "nome": "Alimentos Sadía 382",
+        "categoria": "Alimentos",
+        "preco": 4856.64,
+        "marca": "Sadía",
+        "descricao": "Alimentos da marca Sadía, modelo 2023, ideal para uso diário.",
+        "estoque": 31,
+        "avaliacao": 3.7,
+        "tags": [
+            "alimentos",
+            "sadía",
+            "promoção",
+            "qualidade"
+        ]
+    },
+    {
+        "id": 55,
+        "nome": "Esportes Nike 553",
+        "categoria": "Esportes",
+        "preco": 997.49,
+        "marca": "Nike",
+        "descricao": "Esportes da marca Nike, modelo 2025, ideal para uso diário.",
+        "estoque": 59,
+        "avaliacao": 5.0,
+        "tags": [
+            "esportes",
+            "nike",
+            "promoção",
+            "qualidade"
+        ]
+    },
+    {
+        "id": 56,
+        "nome": "Beleza Avon 613",
+        "categoria": "Beleza",
+        "preco": 945.1,
+        "marca": "Avon",
+        "descricao": "Beleza da marca Avon, modelo 2021, ideal para uso diário.",
+        "estoque": 61,
+        "avaliacao": 4.5,
+        "tags": [
+            "beleza",
+            "avon",
+            "promoção",
+            "qualidade"
+        ]
+    },
+    {
+        "id": 57,
+        "nome": "Livros Record 506",
+        "categoria": "Livros",
+        "preco": 1364.88,
+        "marca": "Record",
+        "descricao": "Livros da marca Record, modelo 2025, ideal para uso diário.",
+        "estoque": 66,
+        "avaliacao": 3.6,
+        "tags": [
+            "livros",
+            "record",
+            "promoção",
+            "qualidade"
+        ]
+    },
+    {
+        "id": 58,
+        "nome": "Beleza O Boticário 165",
+        "categoria": "Beleza",
+        "preco": 2404.33,
+        "marca": "O Boticário",
+        "descricao": "Beleza da marca O Boticário, modelo 2025, ideal para uso diário.",
+        "estoque": 90,
+        "avaliacao": 4.7,
+        "tags": [
+            "beleza",
+            "o boticário",
+            "promoção",
+            "qualidade"
+        ]
+    },
+    {
+        "id": 59,
+        "nome": "Livros Record 300",
+        "categoria": "Livros",
+        "preco": 2735.28,
+        "marca": "Record",
+        "descricao": "Livros da marca Record, modelo 2020, ideal para uso diário.",
+        "estoque": 96,
+        "avaliacao": 4.2,
+        "tags": [
+            "livros",
+            "record",
+            "promoção",
+            "qualidade"
+        ]
+    },
+    {
+        "id": 60,
+        "nome": "Eletrônicos Samsung 556",
+        "categoria": "Eletrônicos",
+        "preco": 3298.79,
+        "marca": "Samsung",
+        "descricao": "Eletrônicos da marca Samsung, modelo 2024, ideal para uso diário.",
+        "estoque": 72,
+        "avaliacao": 3.6,
+        "tags": [
+            "eletrônicos",
+            "samsung",
+            "promoção",
+            "qualidade"
+        ]
+    },
+    {
+        "id": 61,
+        "nome": "Livros Record 809",
+        "categoria": "Livros",
+        "preco": 2488.04,
+        "marca": "Record",
+        "descricao": "Livros da marca Record, modelo 2024, ideal para uso diário.",
+        "estoque": 34,
+        "avaliacao": 4.4,
+        "tags": [
+            "livros",
+            "record",
+            "promoção",
+            "qualidade"
+        ]
+    },
+    {
+        "id": 62,
+        "nome": "Casa Arno 627",
+        "categoria": "Casa",
+        "preco": 4450.54,
+        "marca": "Arno",
+        "descricao": "Casa da marca Arno, modelo 2025, ideal para uso diário.",
+        "estoque": 82,
+        "avaliacao": 3.8,
+        "tags": [
+            "casa",
+            "arno",
+            "promoção",
+            "qualidade"
+        ]
+    },
+    {
+        "id": 63,
+        "nome": "Casa Britânia 634",
+        "categoria": "Casa",
+        "preco": 3183.3,
+        "marca": "Britânia",
+        "descricao": "Casa da marca Britânia, modelo 2025, ideal para uso diário.",
+        "estoque": 62,
+        "avaliacao": 4.0,
+        "tags": [
+            "casa",
+            "britânia",
+            "promoção",
+            "qualidade"
+        ]
+    },
+    {
+        "id": 64,
+        "nome": "Casa Philco 656",
+        "categoria": "Casa",
+        "preco": 1960.04,
+        "marca": "Philco",
+        "descricao": "Casa da marca Philco, modelo 2020, ideal para uso diário.",
+        "estoque": 90,
+        "avaliacao": 4.3,
+        "tags": [
+            "casa",
+            "philco",
+            "promoção",
+            "qualidade"
+        ]
+    },
+    {
+        "id": 65,
+        "nome": "Informática Asus 197",
+        "categoria": "Informática",
+        "preco": 4350.61,
+        "marca": "Asus",
+        "descricao": "Informática da marca Asus, modelo 2022, ideal para uso diário.",
+        "estoque": 25,
+        "avaliacao": 4.6,
+        "tags": [
+            "informática",
+            "asus",
+            "promoção",
+            "qualidade"
+        ]
+    },
+    {
+        "id": 66,
+        "nome": "Alimentos Sadía 941",
+        "categoria": "Alimentos",
+        "preco": 604.91,
+        "marca": "Sadía",
+        "descricao": "Alimentos da marca Sadía, modelo 2021, ideal para uso diário.",
+        "estoque": 29,
+        "avaliacao": 4.5,
+        "tags": [
+            "alimentos",
+            "sadía",
+            "promoção",
+            "qualidade"
+        ]
+    },
+    {
+        "id": 67,
+        "nome": "Eletrônicos LG 844",
+        "categoria": "Eletrônicos",
+        "preco": 1686.03,
+        "marca": "LG",
+        "descricao": "Eletrônicos da marca LG, modelo 2022, ideal para uso diário.",
+        "estoque": 90,
+        "avaliacao": 4.4,
+        "tags": [
+            "eletrônicos",
+            "lg",
+            "promoção",
+            "qualidade"
+        ]
+    },
+    {
+        "id": 68,
+        "nome": "Esportes Nike 708",
+        "categoria": "Esportes",
+        "preco": 2378.98,
+        "marca": "Nike",
+        "descricao": "Esportes da marca Nike, modelo 2020, ideal para uso diário.",
+        "estoque": 30,
+        "avaliacao": 3.6,
+        "tags": [
+            "esportes",
+            "nike",
+            "promoção",
+            "qualidade"
+        ]
+    },
+    {
+        "id": 69,
+        "nome": "Eletrônicos Apple 627",
+        "categoria": "Eletrônicos",
+        "preco": 666.02,
+        "marca": "Apple",
+        "descricao": "Eletrônicos da marca Apple, modelo 2022, ideal para uso diário.",
+        "estoque": 94,
+        "avaliacao": 4.0,
+        "tags": [
+            "eletrônicos",
+            "apple",
+            "promoção",
+            "qualidade"
+        ]
+    },
+    {
+        "id": 70,
+        "nome": "Esportes Nike 973",
+        "categoria": "Esportes",
+        "preco": 4585.29,
+        "marca": "Nike",
+        "descricao": "Esportes da marca Nike, modelo 2021, ideal para uso diário.",
+        "estoque": 100,
+        "avaliacao": 4.1,
+        "tags": [
+            "esportes",
+            "nike",
+            "promoção",
+            "qualidade"
+        ]
+    }
+]
